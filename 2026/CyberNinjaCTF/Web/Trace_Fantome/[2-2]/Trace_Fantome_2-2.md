@@ -14,7 +14,7 @@ Donc on peut essayer de reconstituer avec le lien qu'on a obtenu ` /admin/eviden
 
     http://dyn-01.cnc.oteria.fr:12886/admin/evidence?case=NOCTURNE-07
 
-ça a marcher, le fichier NOCTURNE-07 a bien été téléchargé (disponible en annexe) 
+ça a marcher, le dossier NOCTURNE-07 a bien été téléchargé (disponible en annexe) 
 
 FLAG : 
 
