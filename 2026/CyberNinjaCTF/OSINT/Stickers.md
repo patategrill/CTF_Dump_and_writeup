@@ -14,3 +14,6 @@ Dans la vidéo, nous pouvions observer une rue de style japonais avec une enseig
 ![enseigne](image/1.png)
 
 On peut essayer de rechercher notre capture d'écran sur google image
+
+
+(WU en cours de redaction)
