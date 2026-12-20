@@ -2,8 +2,8 @@
 
 - **Pseudo** : Patategrill
 - **Type** : Jeopardy individuel
-- **Rang** : (en cours) (classement sans ia)
-- **Score** : (en cours)
+- **Rang** : 43ème/101 (classement sans ia)
+- **Score** : 4889 points
 
 
 ## Write-ups : 
