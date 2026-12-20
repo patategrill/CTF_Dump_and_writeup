@@ -1,0 +1,22 @@
+================================================================
+  BINGO !  —  Partie 1 (Web) terminée
+================================================================
+
+Bien joué : vous avez contourné le contrôle d'accès et ouvert le
+dossier scellé de l'opérateur externe (NOCTURNE-07).
+
+  >>> Flag Web 2/2 : CNC{f37719d1a26e170fcc38472f1a6120d9}
+
+----------------------------------------------------------------
+  PASSEZ MAINTENANT À LA PARTIE 2 — FORENSIC
+----------------------------------------------------------------
+
+Les fichiers nécessaires à la suite (journaux + capture réseau de
+l'attaquant) vous sont fournis directement dans l'épreuve
+Forensic « Paquets dans la nuit » :
+
+    incident_bundle.zip  ->  README.txt, auth.log,
+                             proxy_access.log, capture.pcap
+
+Analysez-les pour retrouver le message opérateur, puis le fichier
+exfiltré. Bonne chasse !
