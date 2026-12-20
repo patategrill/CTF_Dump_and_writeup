@@ -30,3 +30,8 @@ On teste avec l'username 'admin' et on essaie de bypass le mot de passe avec : `
 
 ex d'une requete SQL : ` SELECT uid FROM Users WHERE name = '(nom)' AND password = '(mot de passe hashé)'; ` 
 Dans le champ "password" mettre ' permet de fermer le champ, or 1=1 est toujours vrai ce qui valide le mdp forcement et -- est un commentaire sql donc cela permet d'éviter toute la suite de la requete
+
+![Flag](4.png)
+
+On obtient le flag grâce à l'exploit : 
+FLAG : CNC{f92132b4559b07ab288429e1199b12f5}
