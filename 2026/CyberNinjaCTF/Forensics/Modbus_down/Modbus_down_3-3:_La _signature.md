@@ -14,3 +14,4 @@ Format : CNC{...}
 
 (la capture est disponible dans le dossier Modbus_down sous le nom de modbus_down.pcap)
 
+on peut alors trier par protocole modbus comme et par l'ip 10.20.1.66 (ip de l'attaquant trouver dans le 1/3)
