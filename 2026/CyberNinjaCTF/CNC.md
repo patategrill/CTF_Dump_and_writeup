@@ -2,7 +2,7 @@
 
 - **Pseudo** : Patategrill
 - **Type** : Jeopardy individuel
-- **Rang** : (en cours)
+- **Rang** : (en cours) (classement sans ia)
 - **Score** : (en cours)
 
 
