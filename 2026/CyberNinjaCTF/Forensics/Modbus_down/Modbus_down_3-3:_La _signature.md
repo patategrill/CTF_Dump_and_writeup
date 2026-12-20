@@ -14,4 +14,20 @@ Format : CNC{...}
 
 (la capture est disponible dans le dossier Modbus_down sous le nom de modbus_down.pcap)
 
-on peut alors trier par protocole modbus comme et par l'ip 10.20.1.66 (ip de l'attaquant trouver dans le 1/3)
+### Démarche :
+- On a trouver precedement (dans le modbus down 1/3) que l'ip de l'attaquant est 10.20.1.66
+- On a trier dans le modbus_down 2/2 par protocole modbus dans la barre de recherche wireshark avec "modbus" (afin de trouver la bonne requete)
+
+On trie donc par protocole modbus et par l'ip de l'attaquant pour obtenir toute les requetes modbus emise par l'attaquant avec : 
+
+    modbus && ip.addr = 10.20.1.66
+
+On constate des bouts de flag dans les dernieres requètes (chronologiquement)
+
+![1](1.png)
+![2](2.png)
+![3](3.png)
+
+FLAG : 
+
+    CNC{m0dbu5_h45_n0_4uth3nt1c4t10n}
