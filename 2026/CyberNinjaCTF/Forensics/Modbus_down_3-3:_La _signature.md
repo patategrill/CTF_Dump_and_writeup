@@ -2,7 +2,6 @@
 
 - **Nom** : Modbus Down [3/3] : La signature
 - **Catégorie** : Forensic
-- **Points** :
 - **Difficulté** : Facile
 
 ### Description : 
