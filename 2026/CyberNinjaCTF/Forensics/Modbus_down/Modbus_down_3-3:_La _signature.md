@@ -12,5 +12,5 @@ Après son forfait, Lights-Out a laissé un message dans la mémoire de l'automa
 
 Format : CNC{...}
 
-Mot de passe de l'archive : cnc2026
+(la capture est disponible dans le dossier Modbus_down sous le nom de modbus_down.pcap)
 
