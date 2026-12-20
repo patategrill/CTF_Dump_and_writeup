@@ -1,0 +1,16 @@
+# Write-up Modbus Down [3/3] : La signature
+
+- **Nom** : Modbus Down [3/3] : La signature
+- **Catégorie** : Forensic
+- **Points** :
+- **Difficulté** : Facile
+
+### Description : 
+12 décembre, 03h14. Les 12 départs HTA du poste nord viennent de s'ouvrir d'un coup : un quartier entier du 18e est dans le noir. L'équipe OT a récupéré une capture réseau du segment automates (VLAN 20). Lights-Out est passé par là. Retrouvez ce qu'il a fait.
+
+Après son forfait, Lights-Out a laissé un message dans la mémoire de l'automate. Retrouvez-le.
+
+Format : CNC{...}
+
+Mot de passe de l'archive : cnc2026
+
