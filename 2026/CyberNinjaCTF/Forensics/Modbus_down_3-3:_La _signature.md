@@ -24,9 +24,9 @@ On trie donc par protocole modbus et par l'ip de l'attaquant pour obtenir toute 
 
 On constate des bouts de flag dans les dernieres requètes (chronologiquement)
 
-![1](1.png)
-![2](2.png)
-![3](3.png)
+![1](image/1.png)
+![2](image/2.png)
+![3](image/3.png)
 
 FLAG : 
 
