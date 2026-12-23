@@ -15,7 +15,7 @@ Dans la vidéo, nous pouvions observer une rue de style japonais avec une enseig
 
 En recherchant notre image via google images on tombe sur ce resultat : 
 
-![resultat google image](2.png)
+![resultat google image](image/2.png)
 
 Akihabara etant bien un des quartiers de tokyo le flag est : 
 
