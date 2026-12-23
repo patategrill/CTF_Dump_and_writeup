@@ -17,7 +17,7 @@ En recherchant notre image via google images on tombe sur ce resultat :
 
 ![resultat google image](image/2.png)
 
-Akihabara etant bien un des quartiers de tokyo le flag est : 
+Akihabara étant bien l'un des quartiers de Tokyo le flag est : 
 
 FLAG : 
 
