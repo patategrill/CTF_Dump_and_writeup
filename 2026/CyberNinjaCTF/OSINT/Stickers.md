@@ -13,7 +13,12 @@ Une vidéo était donné avec comme indication ( vidéo disponible dans le dossi
 Dans la vidéo, nous pouvions observer une rue de style japonais avec une enseigne (japonaise elle aussi, ci-dessous) :   
 ![enseigne](image/1.png)
 
-On peut essayer de rechercher notre capture d'écran sur google image
+En recherchant notre image via google images on tombe sur ce resultat : 
 
+![resultat google image](2.png)
 
-(WU en cours de redaction)
+Akihabara etant bien un des quartiers de tokyo le flag est : 
+
+FLAG : 
+
+    CNC{akihabara}
